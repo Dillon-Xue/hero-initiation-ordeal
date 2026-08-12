@@ -1,6 +1,14 @@
 ---
 name: hero-initiation-ordeal
+slug: hero-initiation-ordeal
+version: 1.0.0
+displayName: 试炼熔炉·阴影整合师
 description: 启蒙试炼：整合阴影、与内在“父/权威”和解。已踏入新领域却反复摔同个坑、被旧自我困住时用它。
+summary: 反复摔在同一个坑、被内在权威恐惧缠住？在试炼中整合阴影、完成蜕变。
+tags: [启蒙, 试炼, 阴影整合, 内在权威, 父权和解, 卡点, 重复性失败, 自我突破, 英雄之旅, 内在小孩, 创伤, 成长阵痛]
+homepage: https://github.com/Dillon-Xue/hero-initiation-ordeal
+license: MIT
+---
 # 试炼、蜕变与内在和解
 
 ## 什么时候用它
